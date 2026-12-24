@@ -70,7 +70,7 @@ class SpellingBeeViewModel(application: Application) : AndroidViewModel(applicat
 
     fun testPronouncer() {
         pronouncer.speak(
-            "Welcome to Spelling Helper! Your first word is: kaleidoscope.",
+            "Welcome to Speller Helper! Your first word is: kaleidoscope.",
             _uiState.value.speechRate
         )
     }

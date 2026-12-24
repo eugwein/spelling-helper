@@ -189,7 +189,7 @@ private fun HeaderBar(
             Spacer(modifier = Modifier.width(12.dp))
             Column {
                 Text(
-                    text = "Spelling Helper",
+                    text = "Speller Helper",
                     style = MaterialTheme.typography.titleLarge,
                     fontWeight = FontWeight.ExtraBold,
                     maxLines = 1,

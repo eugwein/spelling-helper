@@ -1,4 +1,4 @@
-# Spelling Helper (Android)
+# Speller Helper (Android)
 
 An interactive, voice-synthesized Android Spelling Bee game built with **Kotlin** and **Jetpack Compose**, designed for advanced elementary and middle-school spellers preparing for school, regional, and national spelling bees.
 
