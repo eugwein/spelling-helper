@@ -189,7 +189,7 @@ private fun HeaderBar(
             Spacer(modifier = Modifier.width(12.dp))
             Column {
                 Text(
-                    text = "HiveMind Bee",
+                    text = "Spelling Helper",
                     style = MaterialTheme.typography.titleLarge,
                     fontWeight = FontWeight.ExtraBold,
                     maxLines = 1,
