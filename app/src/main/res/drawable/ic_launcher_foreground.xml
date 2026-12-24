@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Left Wing -->
+    <path
+        android:fillColor="#BAE6FD"
+        android:strokeColor="#0284C7"
+        android:strokeWidth="2"
+        android:pathData="M43,40 C34,30 34,20 43,22 C50,24 52,35 49,43 Z" />
+    <!-- Right Wing -->
+    <path
+        android:fillColor="#BAE6FD"
+        android:strokeColor="#0284C7"
+        android:strokeWidth="2"
+        android:pathData="M65,40 C74,30 74,20 65,22 C58,24 56,35 59,43 Z" />
+    <!-- Bee Body -->
+    <path
+        android:fillColor="#F59E0B"
+        android:strokeColor="#78350F"
+        android:strokeWidth="2.5"
+        android:pathData="M54,40 C69,40 78,49 78,59 C78,69 69,78 54,78 C39,78 30,69 30,59 C30,49 39,40 54,40 Z" />
+    <!-- Stripes -->
+    <path
+        android:strokeColor="#1C1917"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:pathData="M48,42 L48,76 M61,42 L61,76" />
+    <!-- Eye -->
+    <path
+        android:fillColor="#1C1917"
+        android:pathData="M39,55 a2.8,2.8 0 1,0 0.01,0 Z" />
+    <!-- Smile -->
+    <path
+        android:strokeColor="#1C1917"
+        android:strokeWidth="2.2"
+        android:strokeLineCap="round"
+        android:pathData="M35,63 Q38.5,67 42,63" />
+    <!-- Stinger -->
+    <path
+        android:fillColor="#1C1917"
+        android:pathData="M78,56 L86,59 L78,63 Z" />
+</vector>
